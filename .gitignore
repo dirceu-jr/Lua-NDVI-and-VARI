@@ -44,3 +44,8 @@ lua_modules/
 # LuaCov coverage reports
 luacov.stats.out
 luacov.report.out
+
+# Large files
+*.tif
+amazonia_ndvi.png
+amazonia_rgb.png
